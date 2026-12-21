@@ -563,6 +563,12 @@
     display:inline-flex;align-items:center;gap:9px;min-height:52px;
   }
   .float-zap svg{width:22px;height:22px;fill:#fff;flex:none}
+  /* chat ou carrinho abertos: flutuantes somem pra não tampar a conversa */
+  body:has(.chat:not([hidden])) .float-ask,
+  body:has(.chat:not([hidden])) .float-zap,
+  body:has(.drawer:not([hidden])) .float-ask,
+  body:has(.drawer:not([hidden])) .float-zap{display:none}
+  .chat{bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));height:min(640px,calc(100dvh - 36px))}
 
   /* ---------- brilho, movimento e vitrine interativa ---------- */
   .btn{position:relative;overflow:hidden}
