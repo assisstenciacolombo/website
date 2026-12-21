@@ -51,7 +51,7 @@
         "addressCountry": "BR"
       },
       "openingHoursSpecification": [{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"11:00","closes":"18:00"}],
-      "aggregateRating": {"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"369"},
+      "aggregateRating": {"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"134"},
       "areaServed": [
         {
           "@type": "City",
@@ -821,6 +821,15 @@
   .resumo dt{font-weight:700;color:var(--gold-dark)}
   .resumo dd{color:#424245}
   .resumo a{color:var(--gold-dark);font-weight:600}
+
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+  .review-card{background:#fff;border:1px solid #e5e5e0;border-radius:20px;padding:22px;text-align:left;box-shadow:0 6px 24px rgba(0,0,0,.05)}
+  .review-card .stars{color:#f5a623;font-size:18px;letter-spacing:2px}
+  .review-card p{color:#424245;font-size:15.5px;line-height:1.55;margin-top:10px}
+  .review-card .who{margin-top:14px;font-weight:700;color:#1d1d1f}
+  .review-card .when{color:var(--gray);font-size:13.5px;font-weight:400}
+  @media(max-width:900px){ .reviews{grid-template-columns:1fr 1fr} }
+  @media(max-width:600px){ .reviews{grid-template-columns:1fr} }
   @media(max-width:560px){.resumo{padding:24px 20px}.resumo dl{grid-template-columns:1fr;gap:2px}.resumo dt{margin-top:10px}}
   @media (prefers-reduced-motion:reduce){.panel-in,.ccard{animation:none}.tabs button,.ccard,.subtabs button{transition:none}}
 
@@ -1399,11 +1408,18 @@
         <p>O prazo máximo para retirada é de 60 dias após a entrada do aparelho na ordem de serviço.</p>
       </details>
     </div>
-    <div class="resumo" aria-label="Avaliações da loja no Google">
+    <div class="resumo" aria-label="Avaliações da loja no Google" style="max-width:none">
       <h3>⭐ Avaliações no Google</h3>
-      <a href="https://g.page/r/CT0RlGJUzaEzEBE/review" target="_blank" rel="noopener"><img decoding="async" src="img/avaliacoes-google.png" alt="Assistência Colombo Celular: 4,9 de 5 no Google, 369 avaliações de clientes" style="width:100%;max-width:760px;height:auto;border-radius:18px;display:block;margin:.4em 0"></a>
-      <p style="font-size:1.6rem;font-weight:700;margin:.2em 0">4,9 <span style="font-size:1rem;font-weight:400">· 369 avaliações de clientes no Google</span></p>
-      <p>Horário da loja: <b>segunda a sexta, das 11h às 18h</b> · Rua Alexandre Andreatta, 172 — Loja A, Jardim Monza, Colombo, PR · WhatsApp (41) 98402-7119.</p>
+      <p style="font-size:1.6rem;font-weight:700;margin:.2em 0">4,9 <span style="font-size:1rem;font-weight:400">· avaliações de clientes no Google</span></p>
+      <div class="reviews">
+        <article class="review-card"><div class="stars" aria-label="5 de 5 estrelas">★★★★★</div><p>“Tive um imprevisto de última hora com a tela do meu celular e estava com bastante urgência para resolver, principalmente porque precisava dele para trabalhar. Fui muito bem recebida, ele foi extremamente atencioso, tirou todas as minhas dúvidas e realizou o serviço em menos de uma hora! Recomendo demais!”</p><div class="who">Moya <span class="when">· 5 dias atrás · Google</span></div></article>
+        <article class="review-card"><div class="stars" aria-label="5 de 5 estrelas">★★★★★</div><p>“Levei meu ps5 e me surpreendi com atendimento, rápido, responsável e sem enganação....valor justo ...e capricho no trabalho.. recomendo”</p><div class="who">Juliana Mota <span class="when">· 2 semanas atrás · Google</span></div></article>
+        <article class="review-card"><div class="stars" aria-label="5 de 5 estrelas">★★★★★</div><p>“Trabalho muito bom, serviço bem feito e rápido, cara é educado e fera no que faz, muita qualidade”</p><div class="who">Jose Luciano <span class="when">· 3 semanas atrás · Google</span></div></article>
+        <article class="review-card"><div class="stars" aria-label="5 de 5 estrelas">★★★★★</div><p>“Passei para te agradecer e parabelizar seu serviço, muito obrigada, irei te indicar a meus amigos”</p><div class="who">Aglacy Lopes Da Silva <span class="when">· 4 meses atrás · Google</span></div></article>
+        <article class="review-card"><div class="stars" aria-label="5 de 5 estrelas">★★★★★</div><p>“Gostei do atendimento ele explicou tudo certinho e fez a troca no melhor preço possível”</p><div class="who">Joao Guilherme <span class="when">· 2 meses atrás · Google</span></div></article>
+        <article class="review-card"><div class="stars" aria-label="5 de 5 estrelas">★★★★★</div><p>“Excelente serviço e cordialidade no atendimento. Realizei a troca de tela e a colocação de película, tudo feito com muita qualidade. Recomendo!”</p><div class="who">Fernanda Platner <span class="when">· 10 meses atrás · Google</span></div></article>
+      </div>
+      <p style="margin-top:20px">Horário da loja: <b>segunda a sexta, das 11h às 18h</b> · Rua Alexandre Andreatta, 172 — Loja A, Jardim Monza, Colombo, PR · WhatsApp (41) 98402-7119.</p>
       <p><a class="btn" href="https://g.page/r/CT0RlGJUzaEzEBE/review" target="_blank" rel="noopener">Ver avaliações no Google</a> <a class="btn" href="https://g.page/r/CT0RlGJUzaEzEBE/review" target="_blank" rel="noopener">Avaliar a loja</a></p>
     </div>
   </div>
@@ -1412,7 +1428,7 @@
 <footer>
   <div class="wrap">
     <div class="flogo"><img decoding="async" src="img/gen-d6564d162c96.png" alt="Logo dourado da Assistência Colombo Celular">Assistência Colombo Celular</div>
-    <p>Rua Alexandre Andreatta, 172 — Loja A, Jardim Monza, Colombo — PR · Seg a sex, 11h às 18h · ⭐ 4,9 no Google (369 avaliações) · WhatsApp <a href="https://wa.me/5541984027119" target="_blank" rel="noopener">(41) 98402-7119</a> · assistenciacolombo.com.br</p>
+    <p>Rua Alexandre Andreatta, 172 — Loja A, Jardim Monza, Colombo — PR · Seg a sex, 11h às 18h · ⭐ 4,9 no Google · WhatsApp <a href="https://wa.me/5541984027119" target="_blank" rel="noopener">(41) 98402-7119</a> · assistenciacolombo.com.br</p>
     <hr>
     <p>Peças trocadas com garantia de 3 meses a até 1 ano, conforme a peça. Produtos Apple lacrados com 1 ano de garantia Apple; alguns seminovos ainda têm garantia Apple vigente (consulte a cobertura do aparelho). Demais aparelhos vendidos com 30 dias de garantia da loja. Prazo máximo para retirada de aparelhos em conserto: 60 dias após a entrada na ordem de serviço. Preços anunciados à vista no Pix, sujeitos à disponibilidade de cor e capacidade — confirme no WhatsApp antes de vir à loja. Fotos meramente ilustrativas.</p>
     <p>Loja independente. iPhone, MacBook e demais marcas citadas pertencem aos seus respectivos donos; não somos afiliados à Apple nem às outras fabricantes.</p>
