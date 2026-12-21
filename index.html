@@ -2139,6 +2139,9 @@
         imp("fix-garrafa-1300","Garrafa térmica 1300 ml","Garrafa térmica 1300 ml. Confirme a disponibilidade ou encomende pelo WhatsApp.",219.9,"Variedades","Variedades","relogio")
     ]);
 
+    /* Acessórios sem preço no site: valor só pelo WhatsApp */
+    CATALOGO.acessorios.forEach(function (item) { item.price = null; item.price_from = false; });
+
     function cardHTML(item, tab) {
       var thumb = item.image_link
         ? '<div class="thumb' + (item.cover ? ' cover' : '') + '"><img src="' + item.image_link + '" alt="' + (item.image_alt || item.title) + '" loading="lazy" width="600" height="600"></div>'
