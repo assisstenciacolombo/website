@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://assistenciacolombo.com.br/sitemap.xml

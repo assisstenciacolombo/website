@@ -22,9 +22,10 @@ export default async function handler(req, res) {
   if (!key) return res.status(500).json({ error: 'missing_key' });
   const { message, system } = req.body || {};
   if (!message) return res.status(400).json({ error: 'empty' });
-  const models = ['gemini-3.5-flash-lite', 'gemini-3.8-flash'];
+  const models = ['gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-2.5-flash-lite', 'gemini-2.5-flash'];
   let last = null; const attempts = [];
   for (const model of models) {
+   for (let attempt = 0; attempt < 2; attempt++) {
     try {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
         method: 'POST',
@@ -36,10 +37,14 @@ export default async function handler(req, res) {
       if (r.ok && reply) return res.status(200).json({ reply, model });
       last = { model, status: r.status, detail: String(data?.error?.message || data?.error?.status || 'sem detalhe').slice(0, 300) };
       attempts.push(last);
-      if ([400, 401, 403, 429].includes(r.status) && !/model/i.test(last.detail)) break;
+      if (r.status === 503 && attempt === 0) { await new Promise(s => setTimeout(s, 1200)); continue; }
+      break;
     } catch (e) {
       last = { model, status: 0, detail: String(e?.message || e).slice(0, 200) };
+      break;
     }
+   }
+    if (last && [400, 401, 403, 429].includes(last.status) && !/model/i.test(last.detail)) break;
   }
   return res.status(502).json({ error: 'upstream', attempts });
 }
