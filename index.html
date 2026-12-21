@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="icon" href="data:,">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <title>Assistência Colombo Celular — Conserto de celular e iPhone em Colombo, PR</title>
 <meta id="meta-desc" name="description" content="Conserto de celular em Colombo, PR: troca de tela, bateria, conector e reparo em placa no Jardim Monza. iPhones novos lacrados com 1 ano de garantia Apple e seminovos revisados, preços à vista no Pix. Peças com garantia de 3 meses a até 1 ano. WhatsApp (41) 98402-7119.">
 <meta name="keywords" content="conserto de celular Colombo PR, assistência técnica celular Colombo, troca de tela Colombo, iPhone Colombo PR, comprar iPhone Colombo, reparo em placa, troca de bateria, Jardim Monza, Assistência Colombo Celular">
@@ -1695,7 +1698,7 @@
       bot('Prontinho! Seu pedido:\n• Aparelho: ' + aparelho + '\n• Problema: ' + problema +
           '\n\nO valor depende do modelo e da peça — a loja confirma na hora no WhatsApp, e você só autoriza depois de saber o preço. Peças com garantia de 3 meses a até 1 ano.',
           'Enviar e receber o valor', zapLink(texto));
-      setChips(MAIN_CHIPS);
+      setChips([]);
     }
 
     function startQuote(prefixo) {
@@ -1711,7 +1714,7 @@
         if (has(t, ['cancelar', 'voltar', 'deixa pra la'])) {
           flow = null;
           bot('Sem problema! Posso ajudar com outra coisa?');
-          setChips(MAIN_CHIPS);
+          setChips([]);
           return;
         }
         if (flow.step === 'aparelho') {
@@ -1766,17 +1769,18 @@
         fetch('/api/chat', { method:'POST', headers:{'Content-Type':'application/json'},
           body: JSON.stringify({ message: raw.trim(), system: 'Você é a Micheli, atendente virtual da Assistência Colombo Celular, Rua Alexandre Andreatta 172 Loja A, Jardim Monza, Colombo PR. WhatsApp (41) 98402-7119. Responda curto e cordial, máximo 3 frases. Não invente preços: se perguntarem preço de conserto, peça modelo e defeito e convide ao WhatsApp. Garantia de peças de 3 meses a até 1 ano; Apple lacrado 1 ano; aparelhos da loja 30 dias.' }) })
         .then(function(r){ if(!r.ok) throw 0; return r.json(); })
-        .then(function(d){ bot(d.reply, 'Falar no WhatsApp', zapLink('Olá! Vim pelo site. ' + raw.trim())); setChips(MAIN_CHIPS); })
-        .catch(function(){ bot('Essa eu prefiro que a loja responda direto, pra não te passar nada errado. Já deixo sua pergunta pronta no WhatsApp:', 'Enviar minha pergunta', zapLink('Olá! Vim pelo site. ' + raw.trim())); setChips(MAIN_CHIPS); });
+        .then(function(d){ bot(d.reply, 'Falar no WhatsApp', zapLink('Olá! Vim pelo site. ' + raw.trim())); setChips([]); })
+        .catch(function(){ bot('Essa eu prefiro que a loja responda direto, pra não te passar nada errado. Já deixo sua pergunta pronta no WhatsApp:', 'Enviar minha pergunta', zapLink('Olá! Vim pelo site. ' + raw.trim())); setChips([]); });
         return;
       }
-      setChips(MAIN_CHIPS);
+      setChips([]);
     }
 
     function ask(texto) {
       var limpo = (texto || '').trim();
       if (!limpo) return;
       addMsg(limpo, 'user');
+      setChips([]);
       setTimeout(function () { answer(limpo); }, 350);
     }
 
