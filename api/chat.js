@@ -4,7 +4,7 @@ export default async function handler(req, res) {
   if (!key) return res.status(500).json({ error: 'missing_key' });
   const { message, system } = req.body || {};
   if (!message) return res.status(400).json({ error: 'empty' });
-  const models = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-1.5-flash'];
+  const models = ['gemini-3.5-flash-lite', 'gemini-3.8-flash'];
   let last = null; const attempts = [];
   for (const model of models) {
     try {
