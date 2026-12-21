@@ -1496,21 +1496,6 @@
 </div>
 
 <script>
-  document.getElementById('form-orc').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var f = new FormData(e.target);
-    var linhas = ['Olá! Vim pelo site e quero um orçamento.'];
-    var nome = (f.get('nome') || '').trim();
-    var aparelho = (f.get('aparelho') || '').trim();
-    var defeito = f.get('defeito') || '';
-    var detalhes = (f.get('detalhes') || '').trim();
-    if (nome) linhas.push('Nome: ' + nome);
-    linhas.push('Aparelho: ' + aparelho);
-    linhas.push('Problema: ' + defeito);
-    if (detalhes) linhas.push('Detalhes: ' + detalhes);
-    var url = 'https://wa.me/5541984027119?text=' + encodeURIComponent(linhas.join('\n'));
-    window.open(url, '_blank', 'noopener');
-  });
 
   /* ---------- calculadora PagBank (maquininha presencial) ---------- */
   (function () {
