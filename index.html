@@ -47,8 +47,11 @@
         "streetAddress": "Rua Alexandre Andreatta, 172 — Loja A",
         "addressLocality": "Colombo",
         "addressRegion": "PR",
+        "postalCode": "83406-280",
         "addressCountry": "BR"
       },
+      "openingHoursSpecification": [{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"11:00","closes":"18:00"}],
+      "aggregateRating": {"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"369"},
       "areaServed": [
         {
           "@type": "City",
@@ -1396,11 +1399,19 @@
         <p>O prazo máximo para retirada é de 60 dias após a entrada do aparelho na ordem de serviço.</p>
       </details>
     </div>
+    <div class="resumo" aria-label="Avaliações da loja no Google">
+      <h3>⭐ Avaliações no Google</h3>
+      <p style="font-size:1.6rem;font-weight:700;margin:.2em 0">4,9 <span style="font-size:1rem;font-weight:400">· 369 avaliações de clientes no Google</span></p>
+      <p>Horário da loja: <b>segunda a sexta, das 11h às 18h</b> · Rua Alexandre Andreatta, 172 — Loja A, Jardim Monza, Colombo, PR · WhatsApp (41) 98402-7119.</p>
+      <p><a class="btn" href="https://g.page/r/CT0RlGJUzaEzEBE/review" target="_blank" rel="noopener">Ver avaliações no Google</a> <a class="btn" href="https://g.page/r/CT0RlGJUzaEzEBE/review" target="_blank" rel="noopener">Avaliar a loja</a></p>
+    </div>
     <div class="resumo" aria-label="Resumo da loja: serviços, garantia, endereço, WhatsApp e preços principais">
       <h3>Resumo da loja</h3>
       <dl>
         <dt>Loja</dt><dd>Assistência Colombo Celular — assistência técnica e venda de celulares em Colombo, PR</dd>
         <dt>Endereço</dt><dd>Rua Alexandre Andreatta, 172 — Loja A, Jardim Monza, Colombo, PR</dd>
+        <dt>Horário</dt><dd>Segunda a sexta, das 11h às 18h (conforme a ficha da loja no Google)</dd>
+        <dt>Avaliações no Google</dt><dd>⭐ 4,9 — 369 avaliações. <a href="https://g.page/r/CT0RlGJUzaEzEBE/review" target="_blank" rel="noopener">Ver e avaliar no Google</a></dd>
         <dt>WhatsApp</dt><dd><a href="https://wa.me/5541984027119" target="_blank" rel="noopener">(41) 98402-7119</a></dd>
         <dt>Serviços</dt><dd>Troca de tela, bateria e conector de carga; reparo em placa em nível de componente; aparelho que não liga ou molhou; câmera, áudio, tampa, carcaça e sistema. iPhone, Samsung, Xiaomi, Redmi, POCO, Realme, Motorola, Oppo e Blackview.</dd>
         <dt>Garantia</dt><dd>Peças trocadas: 3 meses a até 1 ano, conforme a peça. Produtos Apple lacrados: 1 ano de garantia Apple. Alguns seminovos ainda têm garantia Apple vigente. Demais aparelhos vendidos: 30 dias de garantia da loja.</dd>
@@ -1414,7 +1425,7 @@
 <footer>
   <div class="wrap">
     <div class="flogo"><img decoding="async" src="img/gen-d6564d162c96.png" alt="Logo dourado da Assistência Colombo Celular">Assistência Colombo Celular</div>
-    <p>Rua Alexandre Andreatta, 172 — Loja A, Jardim Monza, Colombo — PR · WhatsApp <a href="https://wa.me/5541984027119" target="_blank" rel="noopener">(41) 98402-7119</a> · assistenciacolombo.com.br</p>
+    <p>Rua Alexandre Andreatta, 172 — Loja A, Jardim Monza, Colombo — PR · Seg a sex, 11h às 18h · ⭐ 4,9 no Google (369 avaliações) · WhatsApp <a href="https://wa.me/5541984027119" target="_blank" rel="noopener">(41) 98402-7119</a> · assistenciacolombo.com.br</p>
     <hr>
     <p>Peças trocadas com garantia de 3 meses a até 1 ano, conforme a peça. Produtos Apple lacrados com 1 ano de garantia Apple; alguns seminovos ainda têm garantia Apple vigente (consulte a cobertura do aparelho). Demais aparelhos vendidos com 30 dias de garantia da loja. Prazo máximo para retirada de aparelhos em conserto: 60 dias após a entrada na ordem de serviço. Preços anunciados à vista no Pix, sujeitos à disponibilidade de cor e capacidade — confirme no WhatsApp antes de vir à loja. Fotos meramente ilustrativas.</p>
     <p>Loja independente. iPhone, MacBook e demais marcas citadas pertencem aos seus respectivos donos; não somos afiliados à Apple nem às outras fabricantes.</p>
@@ -1753,8 +1764,8 @@
       } else if (has(t, ['prazo', 'demora', 'quanto tempo', 'retirar', 'retirada', 'fica pronto'])) {
         bot('O prazo depende do serviço e da peça — a loja te passa a previsão junto com o orçamento, antes de você autorizar.\n\nDepois de pronto, o prazo máximo para retirada é de 60 dias após a entrada na ordem de serviço.');
       } else if (has(t, ['horario', 'abre', 'fecha', 'funciona', 'aberto'])) {
-        bot('Pra confirmar o horário de hoje e já deixar seu atendimento adiantado, chama a loja no WhatsApp:',
-            'Perguntar o horário', zapLink('Olá! Vim pelo site. Qual o horário da loja hoje?'));
+        bot('Nosso horário é de segunda a sexta, das 11h às 18h.\n\nQuer adiantar seu atendimento pelo WhatsApp?',
+            'Chamar no WhatsApp', zapLink('Olá! Vim pelo site e quero atendimento.'));
       } else if (has(t, ['pagamento', 'pagar', 'pix', 'cartao', 'parcela', 'debito', 'credito'])) {
         bot('Os preços anunciados são à vista no Pix. No cartão de crédito, o parcelamento é pela PagBank — dá pra simular na calculadora da seção Preços aqui do site (taxas PagBank Plano Essencial). O valor final a loja confirma no WhatsApp, junto com o seu orçamento.',
             'Perguntar no WhatsApp', zapLink('Olá! Vim pelo site e quero saber as formas de pagamento.'));
