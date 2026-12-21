@@ -3,89 +3,97 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Assistência Colombo — Atendimento Inteligente</title>
-
-<!-- Google tag (gtag.js) -->
+<title>Assistência Colombo Celular — Conserto e Venda em Colombo, PR</title>
+<meta name="description" content="Troca de tela, bateria, reparo em placa e venda de celulares e notebooks no Jardim Monza, Colombo PR. Garantia da loja. WhatsApp (41) 98402-7119.">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1GLD7DZ4ZL"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-1GLD7DZ4ZL');
-</script>
-
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-1GLD7DZ4ZL');</script>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
 <style>
-  :root{ --bg:#000; --surface:#161617; --line:rgba(255,255,255,.1); --text:#F5F5F7; --blue:#2997FF; }
-  body{ font-family:'Inter',sans-serif; background:var(--bg); color:var(--text); }
-  .card{ background:var(--surface); border:1px solid var(--line); border-radius:24px; }
-  .ai-pulse { animation: pulse-blue 2s infinite; }
-  @keyframes pulse-blue {
-    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(41, 151, 255, 0.7); }
-    70% { transform: scale(1.05); box-shadow: 0 0 0 12px rgba(41, 151, 255, 0); }
-    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(41, 151, 255, 0); }
-  }
+:root{--bg:#000;--surface:#161617;--line:rgba(255,255,255,.1);--text:#F5F5F7;--blue:#2997FF;--gold:#d4af37}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.ai-pulse{animation:pulse-blue 2s infinite}
+@keyframes pulse-blue{0%{box-shadow:0 0 0 0 rgba(41,151,255,.7)}70%{box-shadow:0 0 0 14px rgba(41,151,255,0)}100%{box-shadow:0 0 0 0 rgba(41,151,255,0)}}
 </style>
 </head>
+<body class="antialiased">
+<header class="fixed top-0 inset-x-0 z-40 bg-zinc-900/85 backdrop-blur-md border-b border-white/10">
+<nav class="max-w-6xl mx-auto px-4 h-14 flex items-center justify-between text-sm">
+<a href="/" class="flex items-center gap-2 text-white"><img src="img/logo.png" alt="Assistência Colombo Celular" class="w-9 h-9 rounded-full"><span class="font-semibold">Assistência Colombo</span></a>
+<a href="https://wa.me/5541984027119" target="_blank" class="bg-emerald-600 text-white px-4 py-1.5 rounded-full text-xs font-semibold"><i class="fa-brands fa-whatsapp mr-1"></i>WhatsApp</a>
+</nav></header>
 
-<body class="antialiased pb-20">
+<section class="pt-24 px-5 max-w-4xl mx-auto text-center">
+<h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight">Seu celular novo de novo.</h1>
+<p class="text-[#86868B] mt-3 text-base">Troca de tela, bateria e reparo em placa no Jardim Monza, Colombo. Orçamento rápido pelo WhatsApp ou pela nossa I.A.</p>
+<img src="img/iphone-16-pro-max.jpg" alt="iPhone" class="mx-auto mt-6 rounded-3xl w-full max-w-md">
+<div class="flex gap-3 justify-center mt-6 flex-wrap">
+<a href="https://wa.me/5541984027119?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento." target="_blank" class="bg-emerald-600 text-white px-7 py-3.5 rounded-full font-bold text-sm"><i class="fa-brands fa-whatsapp mr-2"></i>Pedir orçamento</a>
+<button onclick="toggleAIChat()" class="bg-[#2997FF] text-white px-7 py-3.5 rounded-full font-bold text-sm"><i class="fa-solid fa-robot mr-2"></i>Falar com a I.A.</button>
+</div></section>
 
-<header class="fixed top-0 inset-x-0 z-40 bg-zinc-900/80 backdrop-blur-md border-b border-white/10">
-  <nav class="max-w-6xl mx-auto px-5 h-14 flex items-center justify-between text-sm">
-    <a href="/" class="flex items-center gap-2 text-white font-medium">
-      <i class="fa-solid fa-mobile-screen-button text-[#2997FF] text-xl"></i>
-      <span class="font-semibold">Assistência Colombo</span>
-    </a>
-    <button onclick="toggleAIChat()" class="bg-[#2997FF] text-white px-4 py-1.5 rounded-full text-xs font-semibold">
-      <i class="fa-solid fa-robot mr-1"></i> Atendimento I.A.
-    </button>
-  </nav>
-</header>
+<section class="px-5 max-w-6xl mx-auto mt-16">
+<h2 class="text-2xl md:text-4xl font-bold text-white text-center">Conserto especializado</h2>
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+<div class="card p-6"><i class="fa-solid fa-mobile-screen text-[#2997FF] text-3xl"></i><h3 class="font-bold text-white mt-3">Troca de tela</h3><p class="text-[#86868B] text-sm mt-1">iPhone, Samsung, Xiaomi, Motorola e mais, com garantia da peça.</p></div>
+<div class="card p-6"><i class="fa-solid fa-battery-full text-[#2997FF] text-3xl"></i><h3 class="font-bold text-white mt-3">Bateria</h3><p class="text-[#86868B] text-sm mt-1">Bateria nova e saúde restaurada, testada na entrega.</p></div>
+<div class="card p-6"><i class="fa-solid fa-microchip text-[#2997FF] text-3xl"></i><h3 class="font-bold text-white mt-3">Reparo em placa</h3><p class="text-[#86868B] text-sm mt-1">Eletrônica em nível de placa: conector, carga, aparelho molhado.</p></div>
+<div class="card p-6"><i class="fa-solid fa-laptop text-[#2997FF] text-3xl"></i><h3 class="font-bold text-white mt-3">Notebooks e games</h3><p class="text-[#86868B] text-sm mt-1">Formatação, limpeza, SSD, memória e conserto de consoles.</p></div>
+</div></section>
 
-<section class="pt-28 px-5 max-w-4xl mx-auto text-center space-y-4">
-  <h1 class="text-3xl md:text-5xl font-extrabold text-white">Orçamento com I.A. em Tempo Real</h1>
-  <p class="text-[#86868B] text-sm">Fale com nosso assistente virtual para consultar valores de trocas de tela, bateria, conectores e reparos em placa.</p>
-  <button onclick="toggleAIChat()" class="ai-pulse bg-[#2997FF] text-white px-8 py-3.5 rounded-xl text-xs font-bold">
-    Abrir Chat da Assistência
-  </button>
-</section>
+<section class="px-5 max-w-6xl mx-auto mt-16">
+<h2 class="text-2xl md:text-4xl font-bold text-white text-center">Celulares à venda</h2>
+<p class="text-[#86868B] text-center mt-2 text-sm">Novos e seminovos revisados. Consulte modelos e valores no WhatsApp.</p>
+<div class="grid grid-cols-2 lg:grid-cols-3 gap-4 mt-8">
+<div class="card"><img src="img/iphone-15-pro.jpg" alt="iPhone 15 Pro" class="w-full aspect-square object-cover"><div class="p-4"><h3 class="font-bold text-white">iPhone 15 Pro</h3><p class="text-[#86868B] text-xs">Consulte disponibilidade</p></div></div>
+<div class="card"><img src="img/iphone-14-pro.jpg" alt="iPhone 14 Pro" class="w-full aspect-square object-cover"><div class="p-4"><h3 class="font-bold text-white">iPhone 14 Pro</h3><p class="text-[#86868B] text-xs">Consulte disponibilidade</p></div></div>
+<div class="card"><img src="img/iphone-13.jpg" alt="iPhone 13" class="w-full aspect-square object-cover"><div class="p-4"><h3 class="font-bold text-white">iPhone 13</h3><p class="text-[#86868B] text-xs">Consulte disponibilidade</p></div></div>
+</div></section>
 
-<!-- WIDGET DE CHAT I.A. REAL -->
-<div id="ai-chat-window" class="fixed bottom-6 right-4 sm:right-6 z-50 w-[92vw] sm:w-[380px] h-[520px] bg-[#161617] border border-white/15 rounded-3xl shadow-2xl flex flex-col overflow-hidden">
-  
-  <div class="bg-zinc-900 px-5 py-4 border-b border-white/10 flex items-center justify-between">
-    <div class="flex items-center gap-3">
-      <div class="w-8 h-8 rounded-full bg-[#2997FF]/20 border border-[#2997FF]/40 flex items-center justify-center text-[#2997FF]">
-        <i class="fa-solid fa-robot"></i>
-      </div>
-      <div>
-        <h4 class="text-xs font-bold text-white">I.A. Assistência Colombo</h4>
-        <span class="text-[10px] text-emerald-400">Online • Atendimento Automático</span>
-      </div>
-    </div>
-    <button onclick="toggleAIChat()" class="text-[#86868B] hover:text-white"><i class="fa-solid fa-xmark"></i></button>
-  </div>
+<section class="px-5 max-w-6xl mx-auto mt-16">
+<h2 class="text-2xl md:text-4xl font-bold text-white text-center">Notebooks à venda</h2>
+<div class="grid sm:grid-cols-2 gap-4 mt-8">
+<div class="card"><img src="img/notebook-dell.jpg" alt="Notebook Dell" class="w-full aspect-[3/2] object-cover"><div class="p-4"><h3 class="font-bold text-white">Notebook Dell</h3><p class="text-[#86868B] text-xs">Revisado, com garantia da loja</p></div></div>
+<div class="card"><img src="img/notebook-inspiron.jpg" alt="Notebook Dell Inspiron" class="w-full aspect-[3/2] object-cover"><div class="p-4"><h3 class="font-bold text-white">Dell Inspiron</h3><p class="text-[#86868B] text-xs">Revisado, com garantia da loja</p></div></div>
+</div></section>
 
-  <div id="ai-chat-body" class="flex-1 p-4 overflow-y-auto space-y-3 text-xs">
-    <div class="bg-zinc-800 text-white p-3.5 rounded-2xl max-w-[85%] rounded-tl-none border border-white/5">
-      Olá! Sou a I.A. da Assistência Colombo. 🤖<br><br>
-      Qual é o modelo do seu aparelho e o defeito dele? (Exemplo: "Quanto custa trocar a tela do iPhone 11?").
-    </div>
-  </div>
+<section class="px-5 max-w-4xl mx-auto mt-16">
+<div class="card p-6 md:p-10 text-center">
+<i class="fa-solid fa-shield-halved text-[#d4af37] text-4xl"></i>
+<h2 class="text-2xl font-bold text-white mt-3">Garantia de verdade</h2>
+<p class="text-[#86868B] mt-2 text-sm">Peças de conserto com garantia de 3 meses a até 1 ano, conforme a peça. Apple lacrado com 1 ano de garantia Apple. Aparelhos da loja com 30 dias de garantia.</p>
+</div></section>
 
-  <div class="p-3 bg-zinc-900 border-t border-white/10">
-    <form onsubmit="handleAISubmit(event)" class="flex gap-2">
-      <input id="ai-input" type="text" placeholder="Digite sua dúvida aqui..." 
-             class="flex-1 bg-black border border-white/15 rounded-xl px-3.5 py-2.5 text-xs text-white focus:border-[#2997FF] focus:outline-none">
-      <button type="submit" id="ai-send-btn" class="bg-[#2997FF] text-white px-4 rounded-xl text-xs font-semibold">
-        <i class="fa-solid fa-paper-plane"></i>
-      </button>
-    </form>
-  </div>
+<footer class="px-5 max-w-4xl mx-auto mt-16 pb-28 text-center">
+<img src="img/logo.png" alt="Assistência Colombo Celular" class="w-24 h-24 mx-auto rounded-full">
+<p class="text-white font-semibold mt-4">Assistência Colombo Celular</p>
+<p class="text-[#86868B] text-sm mt-1">Rua Alexandre Andreatta, 172, Loja A<br>Jardim Monza, Colombo — PR</p>
+<a href="https://wa.me/5541984027119" target="_blank" class="inline-block mt-4 bg-emerald-600 text-white px-7 py-3 rounded-full font-bold text-sm"><i class="fa-brands fa-whatsapp mr-2"></i>(41) 98402-7119</a>
+</footer>
+
+<!-- Ícone flutuante da I.A.: chat fechado, abre só ao clicar -->
+<button id="ai-fab" onclick="toggleAIChat()" aria-label="Abrir atendimento I.A." class="ai-pulse fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-[#2997FF] text-white text-2xl shadow-2xl flex items-center justify-center">
+<i class="fa-solid fa-robot"></i>
+</button>
+
+<div id="ai-chat-window" class="hidden fixed bottom-24 right-4 sm:right-6 z-50 w-[92vw] sm:w-[380px] h-[520px] max-h-[75vh] bg-[#161617] border border-white/15 rounded-3xl shadow-2xl flex flex-col overflow-hidden">
+<div class="bg-zinc-900 px-5 py-4 border-b border-white/10 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-[#2997FF]/20 border border-[#2997FF]/40 flex items-center justify-center text-[#2997FF]"><i class="fa-solid fa-robot"></i></div>
+<div><h4 class="text-xs font-bold text-white">I.A. Assistência Colombo</h4><span class="text-[10px] text-emerald-400">Online • Atendimento Automático</span></div>
 </div>
+<button onclick="toggleAIChat()" class="text-[#86868B] hover:text-white"><i class="fa-solid fa-xmark"></i></button>
+</div>
+<div id="ai-chat-body" class="flex-1 p-4 overflow-y-auto space-y-3 text-xs">
+<div class="bg-zinc-800 text-white p-3.5 rounded-2xl max-w-[85%] rounded-tl-none border border-white/5">Olá! Sou a I.A. da Assistência Colombo. 🤖<br><br>Qual é o modelo do seu aparelho e o defeito dele? (Exemplo: "Quanto custa trocar a tela do iPhone 11?").</div>
+</div>
+<div class="p-3 bg-zinc-900 border-t border-white/10">
+<form onsubmit="handleAISubmit(event)" class="flex gap-2">
+<input id="ai-input" type="text" placeholder="Digite sua dúvida aqui..." class="flex-1 bg-black border border-white/15 rounded-xl px-3.5 py-2.5 text-xs text-white focus:border-[#2997FF] focus:outline-none">
+<button type="submit" id="ai-send-btn" class="bg-[#2997FF] text-white px-4 rounded-xl text-xs font-semibold"><i class="fa-solid fa-paper-plane"></i></button>
+</form></div></div>
 
 <script>
 // Sua chave de API configurada
@@ -180,6 +188,5 @@ async function handleAISubmit(e) {
   chatBody.scrollTop = chatBody.scrollHeight;
 }
 </script>
-
 </body>
 </html>
