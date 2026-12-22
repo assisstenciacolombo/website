@@ -517,6 +517,11 @@
     display:inline-flex;align-items:center;gap:8px;min-height:52px;
   }
   .float-ask .spark{color:var(--gold);font-size:18px;line-height:1}
+  .float-ask{padding:8px 22px 8px 8px;gap:10px;animation:micheliFloat 3.2s ease-in-out infinite}
+  .float-ask .micheli-face{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid var(--gold);box-shadow:0 0 0 0 rgba(212,175,55,.55);animation:micheliPulse 2.4s ease-out infinite}
+  @keyframes micheliFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  @keyframes micheliPulse{0%{box-shadow:0 0 0 0 rgba(212,175,55,.55)}70%{box-shadow:0 0 0 14px rgba(212,175,55,0)}100%{box-shadow:0 0 0 0 rgba(212,175,55,0)}}
+  @media (prefers-reduced-motion:reduce){.float-ask,.float-ask .micheli-face{animation:none}}
   .chat{
     position:fixed;right:18px;z-index:70;width:min(400px,calc(100vw - 24px));
     bottom:calc(82px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
@@ -556,7 +561,7 @@
     background:var(--gold);color:#000;border-radius:980px;padding:11px 20px;min-height:46px;
   }
   @media(max-width:640px){
-    .float-ask{left:12px;padding:12px 17px;font-size:15px;min-height:48px}
+    .float-ask{left:12px;padding:6px 18px 6px 6px;font-size:15px;min-height:48px}.float-ask .micheli-face{width:56px;height:56px}
     .float-zap{right:12px;padding:12px 17px;font-size:15px;min-height:48px}
     .chat{left:12px;right:12px;width:auto}
   }
@@ -1491,7 +1496,7 @@
 
 
 <button class="float-ask" type="button" data-open-assistant aria-haspopup="dialog">
-  <img decoding="async" src="img/micheli-avatar.jpg" alt="Micheli" style="width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid #fff"> Micheli
+  <img class="micheli-face" decoding="async" src="img/micheli-avatar.jpg" alt="Micheli"> Micheli
 </button>
 
 <div class="chat" id="chat" role="dialog" aria-label="Atendente virtual da Assistência Colombo Celular" hidden>
